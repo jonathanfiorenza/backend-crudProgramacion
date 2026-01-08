@@ -25,7 +25,7 @@ Un servicio backend robusto para gestionar servicios de programación, construid
 
 1. Clonar el repositorio
 ``` 
-git clone https://github.com/rollingcodeschool/backend-crudProgramacion.git
+git clone https://github.com/jonathanfiorenza/backend-crudProgramacion.git
 cd backend-crudProgramacion
 ```
 2. Instalar dependencias
