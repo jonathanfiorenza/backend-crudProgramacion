@@ -12,7 +12,7 @@
     "routes",
     "bd mongo"
   ],
-  "author": "Arias Emilse",
+  "author": "jonathan",
   "license": "ISC",
   "type": "module",
   "dependencies": {
